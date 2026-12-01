@@ -18,6 +18,11 @@ Code changes are published to their own repositories:
 - `logs/download/` — ISO download logs (curl + aria2).
 - `evidence/screenshots/` — GRUB, boot, SDDM, Welcome app and terminal captures from the audit VM.
 
+## Rolling-release test ISO
+
+`iso-rolling/` composes a Sunshine OS ISO in Docker from the newest development sources and boot-tests it in QEMU. The stable testing
+channel is `docker/` in the SunshineOS repository.
+
 ## Sunshine Evolution Engine
 
 Run from `evolution-engine/`:

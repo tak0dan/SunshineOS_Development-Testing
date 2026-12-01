@@ -1,0 +1,41 @@
+# Sunshine OS as a Docker build: the ROLLING RELEASE channel (the newest commit of the development branch, fetched on every run).
+# The builder itself lives in SunshineOS (docker/); Docker fetches it from the same branch, so there is only one implementation.
+#
+#   docker compose run --rm --build iso              compose the ISO into ./output/
+#   docker compose run --rm --build boot-test        boot that ISO in QEMU and check it (needs /dev/kvm)
+#   FAST=1 docker compose run --rm --build iso       test build: much faster, larger file
+name: sunshine-iso-rolling
+services:
+  iso:
+    build:
+      context: https://github.com/tak0dan/SunshineOS.git#${SUNSHINE_REF:-Development_Anesthesia}:docker
+    privileged: true                      # mkarchiso needs loop devices and mounts; the host's Docker is NOT shared with it
+    environment:
+      SUNSHINE_REPO: ${SUNSHINE_REPO:-https://github.com/tak0dan/SunshineOS.git}
+      SUNSHINE_REF: ${SUNSHINE_REF:-Development_Anesthesia}
+      TOOLS_REPO: ${TOOLS_REPO:-https://github.com/tak0dan/sunshineos-repo.git}
+      TOOLS_REF: ${TOOLS_REF:-Development_Anesthesia}
+      FAST: ${FAST:-1}                    # rolling builds are test builds by default
+      ZSTD_LEVEL: ${ZSTD_LEVEL:-15}
+      OUTPUT_UID: ${OUTPUT_UID:-1000}
+      OUTPUT_GID: ${OUTPUT_GID:-1000}
+    volumes:
+      - ${SUNSHINE_OUTPUT:-./output}:/output
+      - cache:/cache
+      - work:/volumes/sunshineos-work
+  boot-test:
+    build:
+      context: https://github.com/tak0dan/SunshineOS.git#${SUNSHINE_REF:-Development_Anesthesia}:docker
+      dockerfile: Dockerfile.boot-test
+    profiles: [test]
+    devices:
+      - /dev/kvm:/dev/kvm
+    environment:
+      BOOT_TIMEOUT: ${BOOT_TIMEOUT:-420}
+      OUTPUT_UID: ${OUTPUT_UID:-1000}
+      OUTPUT_GID: ${OUTPUT_GID:-1000}
+    volumes:
+      - ${SUNSHINE_OUTPUT:-./output}:/output
+volumes:
+  cache:
+  work:
