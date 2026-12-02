@@ -1670,7 +1670,7 @@ Unsupported configurations should fail preflight with a precise explanation rath
 
 **Your five-year guarantee should apply to the supported source profiles and supported Sunshine states, not arbitrary Linux installations.**
 
-> **Status 2026-12-02.** The classifier now treats any source with corroborating `ID_LIKE=arch` as a conditional Arch derivative and lets the observed pacman, systemd, boot, repository and package state decide, instead of maintaining a distribution-name allowlist. SteamOS/Steam Deck are refused because their root is image-managed. Shipped in `sunshine-evolution` 1.1.1 (`development` branch, commit `47fd883`, tag `v1.1.1`; packaged in `sunshineos-repo` `Development_Anesthesia` commit `f0b1727`). The remaining work is §14.1, the Arch package gap for genuinely stale systems.
+> **Status 2026-12-02.** The classifier now treats any source with corroborating `ID_LIKE=arch` as a conditional Arch derivative and lets the observed pacman, systemd, boot, repository and package state decide, instead of maintaining a distribution-name allowlist. SteamOS/Steam Deck are refused because their root is image-managed. Shipped in `sunshine-evolution` 1.1.1 (`development` branch, commit `47fd883`, tag `v1.1.1`; packaged in `sunshineos-repo` `Development_Anesthesia` commit `5bb4473`). The remaining work is §14.1, the Arch package gap for genuinely stale systems.
 
 ## **14.1 Another important limitation: the Arch package gap**
 
