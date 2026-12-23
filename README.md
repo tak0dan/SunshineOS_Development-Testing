@@ -1,3 +1,5 @@
+[English](README.md) | [Українська](README.uk.md) | [Español](README.es.md) | [Français](README.fr.md)
+
 # Sunshine OS — Development, Testing & Audit
 
 This repository holds development testing artifacts for Sunshine OS: audit reports,
