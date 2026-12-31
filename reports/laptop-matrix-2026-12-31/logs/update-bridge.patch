@@ -1,0 +1,13 @@
+diff --git a/test/post_install_update.py b/test/post_install_update.py
+index e83b3f8..fec91cc 100644
+--- a/test/post_install_update.py
++++ b/test/post_install_update.py
+@@ -91,6 +91,8 @@ def run(env, case, password, luks_password, artifact_dir: pathlib.Path, *, qvm,
+         code, out = step("syu", "pacman -Syu --noconfirm", UPDATE_TIMEOUT)
+         run.raw = (raw_syu_ok(code, out), f"raw pacman -Syu exit {code}" + ("" if code == 0 else ": sunshine-base file conflict, as documented"
+                                                                           if raw_syu_ok(code, out) else ": unexpected failure (update-syu.log)"))
++        # local bridge row for 1.19 systems (not committed): take base over the unowned files first; a failure is logged, the updater still runs
++        step("bridge", 'ro=/usr/local/bin/sunshine-readonly; echo "before: $(findmnt -no OPTIONS -T /usr)"; [ -x $ro ] && { $ro open; echo "sunshine-readonly open rc=$?"; }; echo "after open: $(findmnt -no OPTIONS -T /usr)"; pacman -S --noconfirm --overwrite \'/usr/share/sunshine/*\' sunshine-update sunshine-base; rc=$?; [ -x $ro ] && $ro close; exit $rc', UPDATE_TIMEOUT)
+         code, out = step("update-run", "sunshine-update-run --yes", UPDATE_TIMEOUT)
+         if code:
+             return False, f"sunshine-update-run --yes exit {code} (update-update-run.log)"

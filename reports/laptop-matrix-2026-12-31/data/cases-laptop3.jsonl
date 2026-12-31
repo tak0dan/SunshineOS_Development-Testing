@@ -1,0 +1,6 @@
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "btrfs", "firmware": "uefi", "id": "s2-03k", "moons": "none", "password": "long", "sun": "polaris", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "ext4", "firmware": "bios", "id": "s2-02i", "moons": "none", "password": "long", "sun": "polaris", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "btrfs", "firmware": "uefi", "id": "s2-cap-btrfs-uefi", "moons": "none", "password": "long", "sun": "capella", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "btrfs", "firmware": "uefi", "id": "s2-sol-btrfs-uefi", "moons": "none", "password": "long", "sun": "sol", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "ext4", "firmware": "bios", "id": "s2-eliz-ext4-bios", "moons": "none", "password": "long", "sun": "eliz", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "ext4", "firmware": "uefi", "id": "s2-sol-ext4-uefi", "moons": "none", "password": "long", "sun": "sol", "swap": "none"}

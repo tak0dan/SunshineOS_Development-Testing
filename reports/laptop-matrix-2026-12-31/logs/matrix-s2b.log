@@ -1,0 +1,23 @@
+start 11:38:57 avail=8430MiB
+FAIL s2-03f+update RuntimeError: qvm: bootstrap command was not received or SSH did not start; take a screenshot and look
+
+PASS s2-03f expected=SUCCESS 4752.7s ~/sunshineos-test/SunshineOS/test/matrix-logs/s2-03f.log
+Traceback (most recent call last):
+  File "~/sunshineos-test/SunshineOS/test/run_install_matrix.py", line 596, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/sunshineos-test/SunshineOS/test/run_install_matrix.py", line 587, in main
+    if attempt_case(args.iso.resolve(), case, args.boot_wait, args.results, args.cross_firmware):
+       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/sunshineos-test/SunshineOS/test/run_install_matrix.py", line 466, in attempt_case
+    outcome = "PASS" if run_case(iso, case, boot_wait, cross_firmware) else "FAIL"
+                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/sunshineos-test/SunshineOS/test/run_install_matrix.py", line 369, in run_case
+    result = run_install(env, command, case)
+  File "~/sunshineos-test/SunshineOS/test/run_install_matrix.py", line 243, in run_install
+    sleep(POLL_SECONDS)
+    ~~~~~^^^^^^^^^^^^^^
+  File "~/sunshineos-test/SunshineOS/test/run_install_matrix.py", line 531, in interrupt
+    raise KeyboardInterrupt(f"received signal {signum}")
+KeyboardInterrupt: received signal 15
+exit=130 end 13:11:14

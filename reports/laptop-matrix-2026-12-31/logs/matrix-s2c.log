@@ -1,0 +1,24 @@
+start 13:11:18 avail=8569MiB
+FAIL s2-03k expected=SUCCESS 391.7s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-03k.log
+FAIL s2-02i expected=SUCCESS 1866.1s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-02i.log
+PASS s2-cap-btrfs-uefi+update 
+PASS s2-cap-btrfs-uefi expected=SUCCESS 3501.4s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-cap-btrfs-uefi.log
+FAIL s2-sol-btrfs-uefi+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-sol-btrfs-uefi expected=SUCCESS 2409.0s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-sol-btrfs-uefi.log
+Traceback (most recent call last):
+  File "~/sunshineos-test/matrix-co/test/run_install_matrix.py", line 596, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/sunshineos-test/matrix-co/test/run_install_matrix.py", line 587, in main
+    if attempt_case(args.iso.resolve(), case, args.boot_wait, args.results, args.cross_firmware):
+       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/sunshineos-test/matrix-co/test/run_install_matrix.py", line 466, in attempt_case
+    outcome = "PASS" if run_case(iso, case, boot_wait, cross_firmware) else "FAIL"
+                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/sunshineos-test/matrix-co/test/run_install_matrix.py", line 335, in run_case
+    time.sleep(boot_wait)
+    ~~~~~~~~~~^^^^^^^^^^^
+  File "~/sunshineos-test/matrix-co/test/run_install_matrix.py", line 531, in interrupt
+    raise KeyboardInterrupt(f"received signal {signum}")
+KeyboardInterrupt: received signal 15
+exit=130 end 15:27:51

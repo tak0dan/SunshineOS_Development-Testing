@@ -1,0 +1,2 @@
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "btrfs", "firmware": "uefi", "id": "s2-25", "moons": "none", "password": "long", "sun": "eliz", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "btrfs", "firmware": "uefi", "id": "s2-26", "moons": "none", "password": "long", "sun": "betelgeuse", "swap": "none"}

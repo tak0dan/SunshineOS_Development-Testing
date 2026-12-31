@@ -1,0 +1,9 @@
+$ ro=/usr/local/bin/sunshine-readonly; echo "before: $(findmnt -no OPTIONS -T /usr)"; [ -x $ro ] && { $ro open; echo "sunshine-readonly open rc=$?"; }; echo "after open: $(findmnt -no OPTIONS -T /usr)"; pacman -S --noconfirm --overwrite '/usr/share/sunshine/*' sunshine-update sunshine-base; rc=$?; [ -x $ro ] && $ro close; exit $rc
+exit 1
+before: ro,noatime,discard=async,space_cache=v2,subvolid=256,subvol=/@
+sunshine-readonly open rc=0
+after open: rw,noatime,discard=async,space_cache=v2,subvolid=256,subvol=/@
+error: failed to init transaction (unable to lock database)
+error: could not lock database: File exists
+  if you're sure a package manager is not already
+  running, you can remove /var/lib/pacman/db.lck

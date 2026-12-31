@@ -1,0 +1,15 @@
+start 16:59:17 avail=8532MiB
+FAIL s2-26c+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-26c expected=SUCCESS 1944.7s ~/sunshineos-test/matrix-co2/test/matrix-logs/s2-26c.log
+PASS s2-sol-b+update 
+PASS s2-sol-b expected=SUCCESS 3082.3s ~/sunshineos-test/matrix-co2/test/matrix-logs/s2-sol-b.log
+FAIL s2-03m+update ip protocol icmp xt match "icmp" counter packets 0 bytes 0 accept
+		ip protocol icmp xt match "icmp" counter packets 0 bytes 0 accept
+		ip protocol icmp xt match "icmp" counter packets 0 bytes 0 accept
+		counter packets 0 bytes 0 jump ufw-user-forward
+capability,landlock,lockdown,yama,apparmor,bpf
+
+
+PASS s2-03m expected=SUCCESS 3530.2s ~/sunshineos-test/matrix-co2/test/matrix-logs/s2-03m.log
+MATRIX SUMMARY PASS=3 FAIL=0
+exit=0 end 19:22:05
