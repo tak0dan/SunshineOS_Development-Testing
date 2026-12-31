@@ -1,0 +1,15 @@
+start 15:28:04 cases-gpu1.jsonl gpu=1 avail=8448MiB
+FAIL s2-03l expected=SUCCESS 1551.7s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-03l.log
+MATRIX SUMMARY PASS=0 FAIL=1
+exit=1 end 15:54:05
+s2-03l with GPU did not pass; rerun with software GL
+start 15:54:05 cases-gpu1.jsonl gpu=0 avail=8709MiB
+FAIL s2-03l+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-03l expected=SUCCESS 1754.1s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-03l.log
+MATRIX SUMMARY PASS=1 FAIL=0
+exit=0 end 16:23:35
+start 16:23:35 cases-gpu2.jsonl gpu=0 avail=8678MiB
+FAIL s2-26b+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-26b expected=SUCCESS 1403.7s ~/sunshineos-test/matrix-co/test/matrix-logs/s2-26b.log
+MATRIX SUMMARY PASS=1 FAIL=0
+exit=0 end 16:47:06

@@ -1,0 +1,7 @@
+start 10:09:32 avail=7935MiB
+FAIL s2-25+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-25 expected=SUCCESS 2845.5s ~/sunshineos-test/SunshineOS/test/matrix-logs/s2-25.log
+FAIL s2-26+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-26 expected=SUCCESS 2502.6s ~/sunshineos-test/SunshineOS/test/matrix-logs/s2-26.log
+MATRIX SUMMARY PASS=2 FAIL=0
+exit=0 end 11:38:49

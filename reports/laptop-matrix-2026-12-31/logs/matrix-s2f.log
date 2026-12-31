@@ -1,0 +1,5 @@
+start 19:22:16 avail=7924MiB
+FAIL s2-26d+update sunshine-update-run --yes exit 1 (update-update-run.log)
+PASS s2-26d expected=SUCCESS 5402.0s ~/sunshineos-test/matrix-bridge/test/matrix-logs/s2-26d.log
+MATRIX SUMMARY PASS=1 FAIL=0
+exit=0 end 20:52:33

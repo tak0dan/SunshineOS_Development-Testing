@@ -1,0 +1,6 @@
+$ pacman -Qkk sunshine-base; true
+exit 0
+backup file: sunshine-base: /etc/sunshine/snapshots.conf (Modification time mismatch)
+backup file: sunshine-base: /etc/sunshine/snapshots.conf (Size mismatch)
+backup file: sunshine-base: /etc/sunshine/snapshots.conf (SHA256 checksum mismatch)
+sunshine-base: 884 total files, 0 altered files

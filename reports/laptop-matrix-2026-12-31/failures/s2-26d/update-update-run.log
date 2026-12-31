@@ -1,0 +1,30 @@
+$ sunshine-update-run --yes
+exit 1
+
+☀ Sunshine OS update
+Good to know: while the update runs you may see lines such as "WARNING: Possibly missing firmware for module: qat_6xxx" or "consolefont: no font found".
+  They come from building the boot image, are normal on Arch systems and mean only that this computer has no such device: you can ignore them.
+  Real problems are listed in a summary at the end, and the whole output is kept in /var/log/sunshine/update.log.
+
+☀ Signing keys
+
+☀ Sunshine tools
+✔ ☕ tools updated: 2026.12.25.1174 -> 2026.12.31.1474 (22 files changed)
+✔ ☕ 0027-stale-boot-leftovers: 15_sunshine_bootguard rewritten so it can never stop grub-mkconfig (old one in /var/lib/sunshine/migration-backup/0027-20261231-195016)
+✔ ☕ 0028-ioscheduler-rule-disks-only: 60-sunshine-ioschedulers.rules now matches disks only
+migrations applied: 2
+
+☀ Another package manager is working: waiting for it to finish (up to 120s)
+
+Another package manager is working right now (process 13002 13047).
+  Stopping it in the middle of its work can leave packages half-installed or with missing files and the package database inconsistent; if a kernel, the boot loader or a core library is being replaced, the computer may not start afterwards.
+  Waiting for it to finish is safe. You can also stop it now: it is ended and its lock file is removed.
+Take a restore point, stop it and go on? [y/N] (no answer means no) 
+✘ 🫖 Another update or install is running. Close it and try again.
+
+repo-keys: locally signed 2D02D512B11CE348129D42793B5237161B56F2BD
+repo-keys: locally signed 419BB4D4FB37D12368561FD644F5F1932BA97882
+repo-keys: locally signed 651622D3032B01332C4A3C50C15FA0F3098D9045
+repo-keys: locally signed AD58505A08F7C325CC2C9496A0C2463DF066CBAF
+repo-keys: accepted key statement serial 2
+repo-keys: trust is up to date and the database signature is good

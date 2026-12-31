@@ -1,0 +1,114 @@
+clippy windfall rc=101 warnings=9 errors=10
+clippy sunshine-ferum-tools rc=0 warnings=0 errors=0
+clippy bootstrap-rust rc=0 warnings=6 errors=0
+shellcheck scripts=358 errors=2 warnings=231
+C cmd test gcc build=1 run=- warnings=1
+C cmd cli gcc build=0 run=- warnings=0
+C cmd test clang build=1 run=- warnings=0
+C cmd cli clang build=0 run=- warnings=0
+C undocheck test gcc build=1 run=- warnings=3
+C undocheck cli gcc build=0 run=- warnings=0
+C undocheck test clang build=1 run=- warnings=0
+C undocheck cli clang build=0 run=- warnings=0
+C updiff test gcc build=1 run=- warnings=2
+C updiff cli gcc build=0 run=- warnings=0
+C updiff test clang build=1 run=- warnings=0
+C updiff cli clang build=0 run=- warnings=0
+pkg calamares rc=0 namcapE=6
+pkg cursedc rc=0 namcapE=1
+pkg gemato rc=4 NOPKG ==> ERROR: A failure occurred in build().
+pkg gentoo-sandbox rc=0 namcapE=0
+pkg illogical-impulse-bibata-modern-classic-bin rc=0 namcapE=0
+pkg illogical-impulse-microtex-git rc=0 namcapE=1
+pkg illogical-impulse-quickshell-git rc=4 NOPKG ==> ERROR: A failure occurred in build().
+pkg librepods rc=0 namcapE=5
+pkg odsync rc=0 namcapE=0
+pkg openpgp-keys-gentoo-release rc=0 namcapE=0
+pkg portage-unprefixed rc=0 namcapE=0
+pkg repo-keys rc=0 namcapE=0
+pkg spkg rc=0 namcapE=0
+pkg sunshine4 rc=0 namcapE=0
+pkg sunshine-art-asmodeus rc=0 namcapE=1
+pkg sunshine-art-betelgeuse rc=0 namcapE=1
+pkg sunshine-art-canopus rc=0 namcapE=1
+pkg sunshine-art-capella rc=0 namcapE=1
+pkg sunshine-art-collection rc=124 NOPKG ==> ERROR: TERM signal caught. Exiting...
+pkg sunshine-art-eirwen rc=0 namcapE=1
+pkg sunshine-art-eliz rc=0 namcapE=1
+pkg sunshine-art-ferruginea rc=0 namcapE=1
+pkg sunshine-art-midra rc=0 namcapE=1
+pkg sunshine-art-polaris rc=0 namcapE=1
+pkg sunshine-art-priorus rc=0 namcapE=1
+pkg sunshine-art-sangvinius rc=0 namcapE=1
+pkg sunshine-art-sirius rc=0 namcapE=1
+pkg sunshine-base rc=0 namcapE=0
+pkg sunshine-blackarch-repo rc=0 namcapE=2
+pkg sunshine-blood-lang rc=0 namcapE=0
+pkg sunshine-boot-rebuild rc=0 namcapE=2
+pkg sunshine-cachyos-kernel-setup rc=0 namcapE=2
+pkg sunshine-cachyos-repos-setup rc=0 namcapE=2
+pkg sunshine-care rc=0 namcapE=0
+pkg sunshine-clock-blood rc=4 NOPKG error: cache directory "~/sunshineos-test/copy/pkgs/sunshine-clock-blood/src/db" is inside checkout "/home/
+pkg sunshine-clock-rust rc=0 namcapE=3
+pkg sunshine-conflicts-blood rc=4 NOPKG error: cache directory "~/sunshineos-test/copy/pkgs/sunshine-conflicts-blood/src/db" is inside checkout "/h
+pkg sunshine-conflicts-rust rc=0 namcapE=3
+pkg sunshine-crypto-profile rc=0 namcapE=2
+pkg sunshine-devvm rc=0 namcapE=0
+pkg sunshine-dkms-rebuild rc=0 namcapE=2
+pkg sunshine-edition-betelgeuse rc=0 namcapE=0
+pkg sunshine-edition-canopus rc=0 namcapE=1
+pkg sunshine-edition-capella rc=0 namcapE=1
+pkg sunshine-edition-eliz rc=0 namcapE=1
+pkg sunshine-edition-ferruginea rc=0 namcapE=1
+pkg sunshine-edition-polaris rc=0 namcapE=2
+pkg sunshine-edition-sangvinius rc=0 namcapE=1
+pkg sunshine-evolution rc=0 namcapE=0
+pkg sunshine-fastfetch rc=0 namcapE=1
+pkg sunshine-ferum-tools rc=0 namcapE=0
+pkg sunshine-gaming-setup rc=0 namcapE=2
+pkg sunshine-gpu-order-blood rc=4 NOPKG error: cache directory "~/sunshineos-test/copy/pkgs/sunshine-gpu-order-blood/src/db" is inside checkout "/h
+pkg sunshine-gpu-order-rust rc=0 namcapE=3
+pkg sunshine-handoff rc=0 namcapE=0
+pkg sunshine-health rc=0 namcapE=1
+pkg sunshine-hwdetect rc=0 namcapE=0
+pkg sunshine-icon-theme rc=0 namcapE=36
+pkg sunshine-keyring rc=0 namcapE=0
+pkg sunshine-mirrors rc=0 namcapE=0
+pkg sunshine-moon-antares rc=0 namcapE=0
+pkg sunshine-moon-europa rc=0 namcapE=0
+pkg sunshine-moon-ganymede rc=0 namcapE=0
+pkg sunshine-moon-io rc=0 namcapE=0
+pkg sunshine-moon-luna rc=0 namcapE=0
+pkg sunshine-moon-titan rc=0 namcapE=0
+pkg sunshine-moon-triton rc=0 namcapE=0
+pkg sunshine-pacman-guard rc=0 namcapE=0
+pkg sunshine-plasma-theme rc=0 namcapE=0
+pkg sunshine-polaris-wallpapers rc=0 namcapE=1
+pkg sunshine-portage rc=0 namcapE=1
+pkg sunshine-preflight rc=0 namcapE=0
+pkg sunshine-prompt-blood rc=4 NOPKG error: cache directory "~/sunshineos-test/copy/pkgs/sunshine-prompt-blood/src/db" is inside checkout "/home
+pkg sunshine-prompt-rust rc=0 namcapE=3
+pkg sunshine-repack rc=0 namcapE=0
+pkg sunshine-rust-switch rc=0 namcapE=1
+pkg sunshine-sddm-sunrise rc=0 namcapE=0
+pkg sunshine-secure rc=0 namcapE=3
+pkg sunshine-snapper-tools rc=0 namcapE=2
+pkg sunshine-snapshot rc=0 namcapE=0
+pkg sunshine-starmap rc=0 namcapE=14
+pkg sunshine-temple-cmd-cursedc rc=0 namcapE=1
+pkg sunshine-temple-undocheck-cursedc rc=0 namcapE=1
+pkg sunshine-temple-updiff-cursedc rc=0 namcapE=1
+pkg sunshine-toolbox rc=0 namcapE=0
+pkg sunshine-tools-gentoo rc=0 namcapE=0
+pkg sunshine-unison rc=0 namcapE=1
+pkg sunshine-update rc=0 namcapE=0
+pkg sunshine-update-space-blood rc=4 NOPKG error: cache directory "~/sunshineos-test/copy/pkgs/sunshine-update-space-blood/src/db" is inside checkout 
+pkg sunshine-update-space-rust rc=0 namcapE=3
+pkg sunshine-upgrade rc=0 namcapE=0
+pkg sunshine-webapp-netflix rc=0 namcapE=2
+pkg sunshine-webapp-notion rc=0 namcapE=2
+pkg sunshine-webapp-outlook rc=0 namcapE=2
+pkg sunshine-webapp-whatsapp rc=0 namcapE=2
+pkg suspcheck rc=0 namcapE=0
+pkg uni-pkg-git rc=4 NOPKG ==> ERROR: A failure occurred in build().
+DONE

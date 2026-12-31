@@ -1,0 +1,3 @@
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "btrfs", "firmware": "uefi", "id": "s2-03f", "moons": "none", "password": "long", "sun": "polaris", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "ext4", "firmware": "bios", "id": "s2-04c", "moons": "none", "password": "long", "sun": "betelgeuse", "swap": "none"}
+{"disk_size": "80", "encryption": "off", "expected": "success", "filesystem": "ext4", "firmware": "bios", "id": "s2-22", "moons": "none", "password": "long", "sun": "sirius", "swap": "none"}

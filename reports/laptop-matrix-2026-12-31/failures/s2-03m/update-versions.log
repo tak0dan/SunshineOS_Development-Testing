@@ -1,0 +1,7 @@
+$ set -e
+v=$(pacman -Q sunshine-base | cut -d" " -f2); echo "sunshine-base $v"; [ "$(vercmp "$v" 0.9-107)" -ge 0 ] || { echo "sunshine-base $v is older than 0.9-107" >&2; exit 1; }
+v=$(pacman -Q sunshine-update | cut -d" " -f2); echo "sunshine-update $v"; [ "$(vercmp "$v" 1.0.0-16)" -ge 0 ] || { echo "sunshine-update $v is older than 1.0.0-16" >&2; exit 1; }
+if pacman -Qq | grep -qx sunshine-modules-cleanup; then echo "package sunshine-modules-cleanup still installed (not replaced)" >&2; exit 1; fi
+exit 0
+sunshine-base 0.9-125
+sunshine-update 1.0.0-17
